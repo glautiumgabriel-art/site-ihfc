@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 28/11/2026 19:34
+Atualizado em: 28/11/2026 19:51
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -438,6 +438,8 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 159. [28/11/2026] referência ensina catálogo e mistura; adaptar, nunca copiar números/som (fonte: L-1509)
 160. [28/11/2026] bot com chat: pedir pelo chat, não operar a tela dele (fonte: L-1510)
 161. [28/11/2026] Chrome do Dr. liberado p/ pesquisa e IAs; bot p/ redes (fonte: L-1511)
+162. [28/11/2026] OpenBot pode tentar logar sem senha; Dr. loga se falhar (fonte: L-1512)
+163. [28/11/2026] quem abre bot/app fecha com dependências ao terminar (fonte: L-1513)
 
 ### dr
 1. [10/11/2026] Ausência de texto no primeiro quadro (0,0s), aparecendo apenas aos 0,25s. -> Inserir o título estático 'COLÁGENO POR DENTRO' já no quadro 0,0s para garantir impacto visual imediato ao rolar o feed. (fonte: VIRAL-QA critica dr-glautium_por-dentro_v3-colageno_previa_v2.mp4)
