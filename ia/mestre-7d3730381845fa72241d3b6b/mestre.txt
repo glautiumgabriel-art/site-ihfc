@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 29/11/2026 19:54
+Atualizado em: 29/11/2026 20:32
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -476,6 +476,7 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 197. [29/11/2026] Config de apps: agente faz abrindo e mexendo (reversivel, antes/depois, sem seguranca/paciente/pagamento); o que nao alcanca pede ao Dr.; evitar fechar (fonte: L-1548)
 198. [29/11/2026] Paciente/senha na tela e nome de paciente as IAs: autorizado pelo Dr.; limites do Claude mantidos (digitar senha, clinica, dinheiro, terceiros) (fonte: L-1549)
 199. [29/11/2026] Prioridade: postar o pendente, parar producao nova, organizar KRAKEN/GF2 e logar contas em perfis dedicados, depois paralelizar (fonte: L-1550)
+200. [29/11/2026] Varios pedidos ao Dr.: mostrar so o primeiro por prioridade, curto e sozinho; o seguinte so depois que ele fizer (fonte: L-1551)
 
 ### dr
 1. [10/11/2026] Ausência de texto no primeiro quadro (0,0s), aparecendo apenas aos 0,25s. -> Inserir o título estático 'COLÁGENO POR DENTRO' já no quadro 0,0s para garantir impacto visual imediato ao rolar o feed. (fonte: VIRAL-QA critica dr-glautium_por-dentro_v3-colageno_previa_v2.mp4)
