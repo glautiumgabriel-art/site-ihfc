@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 29/11/2026 16:03
+Atualizado em: 29/11/2026 17:09
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -463,6 +463,7 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 184. [29/11/2026] Conferir pela URL real no celular; tirar todos os botoes parecidos (fonte: L-1534)
 185. [29/11/2026] Consistencia de personagem = forma, nao altura exata; angulo de camera pode mudar tamanho (fonte: L-1535)
 186. [29/11/2026] Material que o Dr. manda: sempre ADOTAR (com teste) e APRENDER (NOVIDADES-AVALIADAS + segundo cerebro) (fonte: L-1536)
+187. [29/11/2026] Personagem: margem de cabeca + conferir cabeca/maos/rosto quadro a quadro por clipe; cabeca cortada reprova; fundo aprovado e referencia (fonte: L-1537)
 
 ### dr
 1. [10/11/2026] Ausência de texto no primeiro quadro (0,0s), aparecendo apenas aos 0,25s. -> Inserir o título estático 'COLÁGENO POR DENTRO' já no quadro 0,0s para garantir impacto visual imediato ao rolar o feed. (fonte: VIRAL-QA critica dr-glautium_por-dentro_v3-colageno_previa_v2.mp4)
