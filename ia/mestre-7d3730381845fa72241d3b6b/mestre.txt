@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 30/11/2026 18:45
+Atualizado em: 30/11/2026 19:08
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1259,6 +1259,7 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 ### MOTOR 24H
 1. [30/11/2026] frente nao esta travada se ha MP4 final mais novo que o log; marcar log superado (fonte: L-1594) — INTENÇÃO: evitar falso alarme de trava
 2. [30/11/2026] Encerrar órfãos parados >30 min de hora em hora (com exceções) e usar GPU ociosa para LTX dos roteiros aprovados, pela gpu-fila. (fonte: L-1600) — INTENÇÃO: não gastar à toa e usar a GPU parada
+3. [30/11/2026] Todo job LTX/ComfyUI passa pelo pré-voo do gpu-fila; take que falha é refeito 3x, nunca vira imagem parada; pedido do Dr. com --prio dr. (fonte: L-1611) — INTENÇÃO: evitar falha de GPU repetida
 
 ### canais-video
 1. [30/11/2026] Depois de cada render de personagem ou cena, olhar a imagem/quadros em close, personagem por personagem (boca, olhos, língua, laço, mãos, pés, nome), procurando peça solta, deslocada ou atravessando outra; corrigir antes de entregar e registrar o que foi conferido. A expressão de cada personagem deve combinar com o papel dele. (fonte: L-1595) — INTENÇÃO: entregas visuais sem defeito de peça solta e personagens coerentes
