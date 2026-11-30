@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 29/11/2026 21:48
+Atualizado em: 29/11/2026 22:04
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -919,6 +919,7 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 76. [17/11/2026] Legenda de 2-3 palavras com quebra em 2 linhas ('O OUTDOOR THE / KEYS', 'NO MEIO DO / TIROTEIO', 'QUAL DESSES VOCÊ / NUNCA TINHA VISTO?') -> Legenda palavra a palavra, uma por vez, com a palavra-gatilho em neon; 'The Keys' junto na mesma linha. (fonte: VIRAL-QA critica gta_a2-5-detalhes-trailer_v22_react.mp4)
 77. [17/11/2026] Tarja 'TREVOR / Repórter oficial do caos' a ~7% da borda esquerda (0,75-1,0 s), colada na borda; a base ~65-100% do quadro fica preta vazia -> Manter a tarja (elemento fixo), movendo a margem para ≥6% com folga, e entrando em 0,0 s. Usar o espaço da base para o trailer maior ou o CTA com 1/2 visíveis. (fonte: VIRAL-QA critica gta_a2-5-detalhes-trailer_v22_react.mp4)
 78. [21/11/2026] Corte de live do GTA leva motion de qualidade, gancho no 1o segundo e ritmo melhor (fonte: L-1398) — INTENÇÃO: corte de live bonito e otimizado
+79. [29/11/2026] Papagaio informante v8 e a referencia aprovada do GTA; proximos mantem tela cheia sem janela quadrada sobre fundo borrado (fonte: L-1572) — INTENÇÃO: tela cheia no GTA
 
 ### biblia
 1. [13/11/2026] Texto biblico: Biblia aberta ao publico, palavras faceis, frase pode mudar sem perder sentido (fonte: L-1264) — INTENÇÃO: falas compreensiveis e sem problema de direito autoral
@@ -1059,6 +1060,8 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 133. [29/11/2026] Medidor de cota novo segue o desenho dos existentes: so percentual e tempo de renovacao; leitura falha mostra sem leitura (fonte: L-1567) — INTENÇÃO: nao enfeitar alem do pedido
 134. [29/11/2026] Referencia de video: ler todos os quadros antes de afirmar, escrever premissa em 1 linha, medir fundo vivo a 30 fps (fonte: L-1568) — INTENÇÃO: nao adaptar reel por leitura parcial
 135. [29/11/2026] A TRIAGEM e suas conversas configuram OpenBot, Hermes e demais IAs sem novo OK; OpenBot pode criar agentes e conversas; proibicoes fixas mantidas (fonte: L-1569) — INTENÇÃO: acelerar sem depender do Dr. para configuracao de trabalho
+136. [29/11/2026] Historia nova usa personagens novos; duvida que muda o roteiro vira pergunta com opcoes pela area de perguntas da TRIAGEM antes de escrever (fonte: L-1570) — INTENÇÃO: nao adivinhar elenco
+137. [29/11/2026] O pronto sai como esta; os proximos videos exigem ideia, roteiro com sentido e storytelling, com premissa em 1 linha antes de gerar (fonte: L-1571) — INTENÇÃO: criar interesse real de seguir
 
 ### olivia
 1. [13/11/2026] Item esperando o Dr. exige conferencia com menos de 24 h para entrar no boletim (fonte: L-1267) — INTENÇÃO: nao cobrar do Dr. pendencia ja resolvida
