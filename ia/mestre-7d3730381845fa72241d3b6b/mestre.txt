@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 30/11/2026 19:58
+Atualizado em: 30/11/2026 20:17
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1313,6 +1313,7 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 
 ### video/canais
 1. [30/11/2026] Corridas novas: abertura so com a chamada para escolher, frutas dancam 6 s ou mais, nomes em cima na contagem, colisao de volumes proibida; trava automatica no portao (fonte: L-1613) — INTENÇÃO: evitar fruta ocupando o espaco de outra e abertura narrando cada nome
+2. [30/11/2026] Corridas: molde da corrida favela ate o Dr. mudar; so troca local e obstaculos (fonte: L-1622) — INTENÇÃO: repetir o formato que viralizou
 
 ### TRIAGEM CENTRAL
 1. [30/11/2026] Despacho que nasce de print do Dr. leva o caminho da imagem, a descrição (janela, perfil, aba, hora) e o pedido; a executora abre a imagem e devolve print da tela inteira. (fonte: L-1614) — INTENÇÃO: a conversa filha entender o que o Dr. mostrou
