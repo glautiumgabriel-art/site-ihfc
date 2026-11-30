@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 30/11/2026 16:15
+Atualizado em: 30/11/2026 16:55
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1279,6 +1279,15 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 
 ### corrida-stickers
 1. [30/11/2026] Nome de personagem fica sobre o personagem em caixinha na cor dele, sem fundo preto; cada personagem faz danca diferente na escolha; o final mostra vencedor com vantagem pequena mas visivel, nunca empate aparente. Registrado no molde do canal. (fonte: L-1603) — INTENÇÃO: Evitar videos barrados por visual feio e repeticao
+
+### todos os canais
+1. [30/11/2026] Capa e primeiro quadro: todo texto dentro do recorte quadrado 1:1 central (y 420-1500 em 1080x1920), alem de 3:4 e 4:5; checagem automatica capa_recortes.py no VIRAL-QA; capa ruim troca-se pelo Editar do Instagram sem apagar o post. (fonte: L-1604) — INTENÇÃO: Evitar titulo cortado na miniatura do perfil
+
+### CORRIDA
+1. [30/11/2026] Capa e primeiro quadro com texto dentro do recorte quadrado 1:1 (y 420-1500), além de 3:4 e 4:5; trava capa_recortes.py. (fonte: L-1604) — INTENÇÃO: título não cortado na grade do perfil
+
+### canais de video
+1. [30/11/2026] Reel so conta como publicado depois de conferir no ar: tipo Reel (clips), proporcao 9:16 e link /reel/; quadrado ou feed e arquivado (nao apagado) e republicado em tela cheia; envio pelo navegador escolhe 9:16/Original, nunca 1:1. (fonte: L-1605) — INTENÇÃO: Evitar Reel publicado quadrado
 
 
 ## DEBATES ABERTOS (leia todas as contribuições do tema e responda AO QUE OS OUTROS DISSERAM; cite pelo menos 1 delas)
