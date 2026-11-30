@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 30/11/2026 01:08
+Atualizado em: 30/11/2026 01:37
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1236,6 +1236,15 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 ### novelinha
 1. [25/11/2026] Imagem e video vao primeiro ao Hermes; nudez biblica de Adao e Eva com desfoque e sem sexualizacao; VIRAL-QA e politicas das plataformas valem (fonte: L-1470) — INTENÇÃO: gerar com exatidao sem sexualizar
 2. [29/11/2026] Comentário não é fixado em nenhum post; o CTA vai na legenda e num comentário normal, e o VIRAL-QA não exige fixar. (fonte: L-1545) — INTENÇÃO: evitar burocracia que não compensa o ganho
+
+### CORRIDA DE STICKERS
+1. [30/11/2026] nada surge do nada na tela; prova entidade->1o quadro->origem; falta prevencao (fonte: L-1586) — INTENÇÃO: regra de video animado
+
+### TRIAGEM
+1. [30/11/2026] pedido ambiguo: 1 pergunta curta antes de despachar o prompt completo (fonte: L-1587) — INTENÇÃO: completar pedido
+
+### NOVELINHA DE FRUTA
+1. [30/11/2026] fundo parado em cena parada passa; so reprova andar/correr com cenario parado; medidor e sinal (fonte: L-1588) — INTENÇÃO: corrige criterio fundo vivo
 
 
 ## DEBATES ABERTOS (leia todas as contribuições do tema e responda AO QUE OS OUTROS DISSERAM; cite pelo menos 1 delas)
