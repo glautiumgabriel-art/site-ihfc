@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 30/11/2026 17:38
+Atualizado em: 30/11/2026 17:50
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1286,6 +1286,7 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 ### CORRIDA
 1. [30/11/2026] Capa e primeiro quadro com texto dentro do recorte quadrado 1:1 (y 420-1500), além de 3:4 e 4:5; trava capa_recortes.py. (fonte: L-1604) — INTENÇÃO: título não cortado na grade do perfil
 2. [30/11/2026] Só marcar publicado depois de conferir no ar (/reel/, clips, 9:16); envio pelo navegador nunca em 1:1/4:5; post errado se arquiva e republica. (fonte: L-1605) — INTENÇÃO: não repetir Reel quadrado no ar
+3. [30/11/2026] Saída vazia do Hermes não prova travamento: conferir provas de vida (processo, fila da GPU, arquivo novo) antes de relançar. (fonte: L-1607) — INTENÇÃO: não duplicar render por falso travamento
 
 ### canais de video
 1. [30/11/2026] Reel so conta como publicado depois de conferir no ar: tipo Reel (clips), proporcao 9:16 e link /reel/; quadrado ou feed e arquivado (nao apagado) e republicado em tela cheia; envio pelo navegador escolhe 9:16/Original, nunca 1:1. (fonte: L-1605) — INTENÇÃO: Evitar Reel publicado quadrado
@@ -1294,6 +1295,9 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 
 ### DIABO TALK SHOW
 1. [30/11/2026] Antes de produzir formato novo, conferir cada ponto da ideia literal do Dr. contra o plano; versão nova não herda montagem fora do formato; checar_plano.py barra render sem os 5 pontos. (fonte: L-1606) — INTENÇÃO: não pedir ao Dr. que repita a ideia
+
+### TODAS
+1. [30/11/2026] Rodar --help em script sem argparse executa o script: conferir argparse antes; hook pedido à AUDITORIA. (fonte: L-1608) — INTENÇÃO: não disparar script sem querer
 
 
 ## DEBATES ABERTOS (leia todas as contribuições do tema e responda AO QUE OS OUTROS DISSERAM; cite pelo menos 1 delas)
