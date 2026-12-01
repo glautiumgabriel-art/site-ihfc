@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 01/12/2026 02:14
+Atualizado em: 01/12/2026 02:43
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1174,6 +1174,7 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 5. [01/12/2026] Estúdio novo se chama Matrix Studio (também Studio Matrix); kit antigo segue Animated Shorts Studio. (fonte: L-1655) — INTENÇÃO: Nome oficial
 6. [01/12/2026] Várias IAs trabalham ao mesmo tempo; fica revogada a regra de uma IA por vez na tela (L-1411); vez de tela só para mouse real. (fonte: L-1657) — INTENÇÃO: Dr. nunca pediu uma IA por vez; gera gargalo
 7. [01/12/2026] Passo que falhou com o mesmo erro não volta a ser pedido ao Dr.; muda-se o caminho. (fonte: L-1659) — INTENÇÃO: Não pedir relogar mil vezes
+8. [01/12/2026] Multitask: tarefas independentes em paralelo, cada uma na sua sessão ou janela; vários motores por assunto; só espera quem disputa o mesmo mouse físico ou janela. Reforça a L-1657. (fonte: L-1664) — INTENÇÃO: Acelerar com paralelismo
 
 ### KRAKEN
 1. [15/11/2026] C: so Windows e programas; resto no G:; vigia aponta o culpado (fonte: L-1325) — INTENÇÃO: G: com toda intensidade, C: livre
