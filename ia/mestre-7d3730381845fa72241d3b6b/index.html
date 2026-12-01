@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Arquivo mestre das IAs</title></head><body><pre style="white-space:pre-wrap;font:14px/1.5 monospace;max-width:900px;margin:16px auto;padding:0 16px"># ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 30/11/2026 21:28
+Atualizado em: 30/11/2026 21:41
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1275,6 +1275,8 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 8. [30/11/2026] Hermes só atualiza às 04h30: updates.check=false no KRAKEN e GF2 e tarefa de madrugada (fonte: L-1634) — INTENÇÃO: estabilidade do KRAKEN
 9. [30/11/2026] Robô nunca abre link pelo navegador padrão (Edge): Chrome explícito no perfil da conta; trava e vigia de msedge (fonte: L-1635) — INTENÇÃO: estabilidade do KRAKEN
 10. [30/11/2026] Autostart de app da loja só por shell:AppsFolder, só o essencial (fonte: L-1636) — INTENÇÃO: estabilidade do KRAKEN
+11. [30/11/2026] Leitor WhatsApp não fixa a versão: buscar client_revision no sw.js a cada conexão e recuar entre tentativas. (fonte: L-1637) — INTENÇÃO: evitar 405 em série
+12. [30/11/2026] PowerShell 5.1: nunca Get-Content -Raw sem -Encoding em UTF-8; usar IO.File ReadAllText/WriteAllText. (fonte: L-1638) — INTENÇÃO: não corromper config
 
 ### canais-video
 1. [30/11/2026] Depois de cada render de personagem ou cena, olhar a imagem/quadros em close, personagem por personagem (boca, olhos, língua, laço, mãos, pés, nome), procurando peça solta, deslocada ou atravessando outra; corrigir antes de entregar e registrar o que foi conferido. A expressão de cada personagem deve combinar com o papel dele. (fonte: L-1595) — INTENÇÃO: entregas visuais sem defeito de peça solta e personagens coerentes
