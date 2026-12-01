@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 30/11/2026 21:58
+Atualizado em: 30/11/2026 22:12
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1298,9 +1298,11 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 
 ### corrida-stickers
 1. [30/11/2026] Nome de personagem fica sobre o personagem em caixinha na cor dele, sem fundo preto; cada personagem faz danca diferente na escolha; o final mostra vencedor com vantagem pequena mas visivel, nunca empate aparente. Registrado no molde do canal. (fonte: L-1603) — INTENÇÃO: Evitar videos barrados por visual feio e repeticao
+2. [30/11/2026] Corrida nova copia a receita do Reel que viralizou (favela v3): so cenario, obstaculos e locucao deles mudam; sem danca nem elemento extra; nenhum sticker pode ficar cortado na borda. Trava trava_corrida regras f e g no portao. (fonte: L-1642) — INTENÇÃO: Repetir o que deu certo em vez de reinventar; evitar corte de sticker
 
 ### todos os canais
 1. [30/11/2026] Capa e primeiro quadro: todo texto dentro do recorte quadrado 1:1 central (y 420-1500 em 1080x1920), alem de 3:4 e 4:5; checagem automatica capa_recortes.py no VIRAL-QA; capa ruim troca-se pelo Editar do Instagram sem apagar o post. (fonte: L-1604) — INTENÇÃO: Evitar titulo cortado na miniatura do perfil
+2. [30/11/2026] Vídeo que viralizou vira molde exato: o próximo troca só local e acontecimentos, sem elemento novo; personagem cortado na borda reprova. Erro repetido da L-1622. (fonte: L-1641) — INTENÇÃO: Repetir a fórmula que viralizou sem inventar
 
 ### CORRIDA
 1. [30/11/2026] Capa e primeiro quadro com texto dentro do recorte quadrado 1:1 (y 420-1500), além de 3:4 e 4:5; trava capa_recortes.py. (fonte: L-1604) — INTENÇÃO: título não cortado na grade do perfil
