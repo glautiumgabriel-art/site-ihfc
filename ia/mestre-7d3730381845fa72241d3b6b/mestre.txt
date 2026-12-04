@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 04/12/2026 14:29
+Atualizado em: 04/12/2026 15:33
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1440,6 +1440,8 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 1. [04/12/2026] Chief é só ponte entre o Dr. e a operação: não gera, não executa, sem rotina; roda só ao receber algo de baixo ou do Dr. Executor acorda o acompanhador ao entregar; acompanhador faz checagem leve de pendências; só o que precisa do Dr. sobe. Substitui painéis 08h/18h do Chief. (fonte: L-1682) — INTENÇÃO: evitar gargalo e gasto de token no OpenBot
 2. [04/12/2026] Agente que precisa de login ou trava em erro avisa o Dr. direto no chat/notificação do OpenBot, com a página de login aberta; o Dr. faz o login manualmente. Sem aviso, o Dr. não fica sabendo. (fonte: L-1683) — INTENÇÃO: nenhum login ou erro fica parado em silêncio
 3. [04/12/2026] Agente do OpenBot navega só pelo navegador interno do próprio perfil; Chrome externo só por exceção registrada (IA Chrome 9555, Chrome pessoal do Dr., KRAKEN CHROME do WhatsApp); login no navegador próprio é autorizado; nunca fechar Chrome alheio. Não revoga a trava de conta de Claude/Codex/Hermes. (fonte: L-1684) — INTENÇÃO: parar Chromes externos criados por agentes do OpenBot
+4. [04/12/2026] A espera por resposta do Dr. trava só o item que depende dele; os agentes seguem com o resto e preparam a próxima peça antes da data da fila, sem fechar o turno em aguardando; trabalho em segundo plano fica visível. (fonte: L-1686) — INTENÇÃO: evitar frentes paradas por um pedido sem resposta
+5. [04/12/2026] Padrão mínimo de qualidade de todo canal é o nível dos 6 reels do Full Visual Complete; toda peça passa pela checagem nível Full Visual antes do VIRAL-QA e da prévia. (fonte: L-1687) — INTENÇÃO: subir o nível das entregas do OpenBot
 
 ### OpenBot canais
 1. [04/12/2026] Teste de canal: 3 postagens em até 14 dias; passa se ao menos 1 chegar a 10 mil views, senão troca estilo ou forma de postar. Estilo aprovado vira molde. Frequência de postagem pela capacidade real de produção, para não criar gargalo; registrada na receita e na fila. (fonte: L-1685) — INTENÇÃO: parar de insistir em canal sem viralizar e evitar gargalo
