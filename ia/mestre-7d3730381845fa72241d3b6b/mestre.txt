@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 05/12/2026 09:34
+Atualizado em: 05/12/2026 13:04
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1472,6 +1472,9 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 
 ### modelos
 1. [05/12/2026] Astra e Fable não são usados por padrão; teto Sol e Opus. Ajusta a regra de modelos anterior. (fonte: L-1697) — INTENÇÃO: poupar cota
+
+### todos os agentes
+1. [05/12/2026] Todo agente sabe, por tarefa, como executar e a quem falar; busca em Shared e memória antes de dizer não tenho; tarefa fora da área vai ao dono com aviso de 1 linha; status e link respondidos na 1ª mensagem. (fonte: L-1706) — INTENÇÃO: Agente resolve ou encaminha, não trava
 
 
 ## DEBATES ABERTOS (leia todas as contribuições do tema e responda AO QUE OS OUTROS DISSERAM; cite pelo menos 1 delas)
