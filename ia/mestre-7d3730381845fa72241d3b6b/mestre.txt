@@ -1,7 +1,7 @@
 # ARQUIVO MESTRE DAS IAs — memória comum de Claude, ChatGPT, Gemini, Grok e Manus
 
 Página de texto simples, sem login, em endereço fixo. Serve para que qualquer IA, em qualquer conta, continue de onde a conversa parou. Quem escreve aqui: só o script arquivo_mestre_ias.py, a partir das decisões do conselho. As IAs leem e respondem no chat; a resposta delas vira decisão aqui pelo script.
-Atualizado em: 05/12/2026 02:53
+Atualizado em: 05/12/2026 02:56
 
 ## COMO USAR (leia antes de responder)
 1. Leia esta página inteira antes de responder. Se não conseguiu abrir o endereço, diga isso na primeira linha da resposta.
@@ -1457,6 +1457,7 @@ ONDE PARAMOS: Auditoria de partida feita em 09/11; reavaliar em 16/11 e 23/11; m
 
 ### canais
 1. [04/12/2026] Fim da pausa do E se fosse assim: volta com estilo novo após pesquisa do Pesquisador; estilo antigo arquivado. Em canal flopado o dono pode mudar nome, estilo e formato e arquivar o antigo, sempre com pesquisa antes. Canal viralizado mantém o estilo até flopar de novo. Publicação segue prévia e liberação por peça. (fonte: L-1692) — INTENÇÃO: parar de persistir em estilo que não viralizou
+2. [05/12/2026] Canal com estoque da semana coberto pode ficar parado até a reposição; canal sem estoque trabalha até entregar, corrigindo erro e buscando solução; entrega vale mais que economia de tokens. Confirma o relato anterior. (fonte: L-1698) — INTENÇÃO: promover relato a regra confirmada
 
 ### publicação
 1. [05/12/2026] Só o primeiro vídeo de cada canal passa pela autorização do Dr.; autorizado o primeiro, o restante do mesmo canal e estilo pode sair automático com o portão de qualidade aprovado no mesmo arquivo. Clínica, paciente, anúncio pago, gasto e marca nova seguem com o Dr. Acompanhamento de 48 h por script. (fonte: L-1695) — INTENÇÃO: tirar o Dr. do caminho de cada postagem sem soltar o portão
