@@ -61,7 +61,17 @@
     chips.hidden = !open;
     root.toggleAttribute('data-chips', open);
     orb.setAttribute('aria-expanded', String(open));
-    if (open) { clearTip(); $('.iris-chips button', root).focus({preventScroll:true}); }
+    chips.style.transform = '';
+    if (open) { clearTip(); $('.iris-chips button', root).focus({preventScroll:true}); evitaConversao(); }
+  }
+  // 09/12: painel aberto nunca cobre botão de conversão (WhatsApp / Agendar); sobe o painel acima dele
+  function evitaConversao() {
+    const pr = chips.getBoundingClientRect();
+    const alvos = [...document.querySelectorAll('a[href*="wa.me"], a, button')].filter(a => !root.contains(a) && /wa\.me|agend/i.test((a.getAttribute('href') || '') + ' ' + a.textContent));
+    let sobe = 0;
+    for (const a of alvos) { const r = a.getBoundingClientRect(); if (!r.width || r.bottom < 0 || r.top > innerHeight) continue;
+      if (r.left < pr.right && r.right > pr.left && r.top < pr.bottom + sobe * 0 && r.bottom > pr.top) sobe = Math.max(sobe, pr.bottom - r.top + 10); }
+    if (sobe && pr.top - sobe > 8) chips.style.transform = `translateY(${-sobe}px)`;
   }
   const storageKey = 'ihfc.iris.minimized';
   function minimize(value, focus) {
